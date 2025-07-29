@@ -297,7 +297,7 @@ if ($confirm -ne "N" -and $confirm -ne "n") {
 
 <VirtualHost *:443>
     ServerName $serverName
-    DocumentRoot "$docRoot/"
+    DocumentRoot "$docRoot"
     SSLEngine on
     SSLCertificateFile "$certDir\server.crt"
     SSLCertificateKeyFile "$certDir\server.key"
